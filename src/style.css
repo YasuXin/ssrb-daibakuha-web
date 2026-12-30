@@ -410,6 +410,8 @@ main {
   width: 90%;
   max-width: 800px;
   height: 90%;
+  margin-top: 5vh;
+  margin-bottom: 5vh;
 }
 
 #result-auth {
