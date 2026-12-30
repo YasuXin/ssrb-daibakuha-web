@@ -400,6 +400,8 @@ main {
   border-radius: 10px;
   overflow-y: auto;
   font-family: san serif;
+  padding-top: 5vh;
+  padding-bottom: 5vh;
 }
 
 #result-ranking-box {
@@ -410,8 +412,6 @@ main {
   width: 90%;
   max-width: 800px;
   height: 90%;
-  margin-top: 5vh;
-  margin-bottom: 5vh;
 }
 
 #result-auth {
