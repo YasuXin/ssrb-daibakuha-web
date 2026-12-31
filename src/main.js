@@ -12,7 +12,7 @@ import {
   deleteHistoryContainerEl,
   deleteHistoryErrorEl,
   deleteHistorySubmitButtonEl,
-  deleteHistorySubmitFormEl,
+  deleteHistorySubmitFormEl, evaluateCommentContainerElement,
   evaluateCommentElement,
   evaluateElement,
   explosionsElement, historyButtonEl, historyCloseButtonEl,
@@ -31,14 +31,14 @@ import {
   loginNameInputEl,
   loginPasswordInputEl,
   loginSubmitButtonEl,
-  loginSubmitFormEl, logoutButtonEl,
+  loginSubmitFormEl, logoutButtonEl, mainContainerEl,
   plusScoreElement, registerRankingButtonEl, registerRankingNotAuthEl,
   reloadButtonElement,
   reloadGameButtonEl, resultAuthEl,
   resultContainerElement, resultPostErrorEl, resultRankingCloseButtonEl,
   resultRankingContainerEl, resultRankingTBodyEl,
   resultSsrbtnElement, resultYourRankingEl, resultZeroScoreEl,
-  scoreElement,
+  scoreElement, serverRefusedErrorEl,
   signup400ErrorEl,
   signup409ErrorEl, signupButtonEl, signupCloseButtonEl, signupContainerEl,
   signupErrorEl,
@@ -307,6 +307,9 @@ const throwConsoleError = (e) => {
   } else if (e.status === 500) {
     console.error('INTERNAL SERVER ERROR : ' + e)
     internalServerErrorEl.classList.remove('hidden')
+  }else if (e instanceof TypeError) {
+    console.error('NETWORK ERROR : ' + e)
+    serverRefusedErrorEl.classList.remove('hidden')
   } else {
     console.error(e)
   }
@@ -1392,6 +1395,8 @@ for (let i = 1; i <= 5; i++) {
   }
 
   imageEl.appendChild(imgElement);
+
+  mainContainerEl.classList.remove('hidden')
 }
 
 /*
@@ -1513,6 +1518,8 @@ const stopGame = async () => {
 
   await playEndGongSe();
 
+  evaluateCommentContainerElement.classList.add('hidden');
+
   // ターゲットカーソルを削除する
   while (true) {
     let targetFlag = false; // ターゲットカーソルが一つでもあればtrueにする
@@ -1593,6 +1600,7 @@ const stopGame = async () => {
   }
   evaluateElement.innerHTML = evaluate;
   evaluateCommentElement.innerHTML = evaluateComment;
+  evaluateCommentContainerElement.classList.remove('hidden');
 
   if (score === 0 && myAccount.get('user')) {
     resultZeroScoreEl.classList.remove('hidden');

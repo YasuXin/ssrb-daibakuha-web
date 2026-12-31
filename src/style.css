@@ -400,8 +400,6 @@ main {
   border-radius: 10px;
   overflow-y: auto;
   font-family: san serif;
-  padding-top: 5vh;
-  padding-bottom: 5vh;
 }
 
 #result-ranking-box {
@@ -428,11 +426,12 @@ main {
   align-items: center;
   flex-direction: column;
   margin-top: 1rem;
-  font-size: 1.5rem;
+  font-size: calc(var(--canvas-height) / 490 * 14);
 }
 
 #result-your-ranking {
-  font-size: 5rem;
+  font-family: "Knewave", system-ui;
+  font-size: calc(var(--canvas-height) / 490 * 60);
   font-style: italic;
   display: inline-block;
   margin: 0 0.5rem;
@@ -440,7 +439,7 @@ main {
 
 #result-ranking-name {
   height: 2rem;
-  font-size: 1.2rem;
+  font-size: calc(var(--canvas-height) / 490 * 16);
   color: #333;
   background-color: #fff;
   border-radius: 10px;
@@ -449,11 +448,11 @@ main {
 }
 
 #result-user-name {
-  font-size: 1.8rem;
+  font-size: calc(var(--canvas-height) / 490 * 20);
   font-weight: bold;
 }
 #result-top10-title {
-  font-size: 1.4rem;
+  font-size: calc(var(--canvas-height) / 490 * 16);
   font-weight: bold;
   margin-top: 1rem;
 }
@@ -471,6 +470,11 @@ main {
 
 #result-ranking-table th, #result-ranking-table td {
   text-align: center;
+}
+
+#result-ranking-table th {
+  background-color: rgb(180,220,200);
+  font-weight: bold;
 }
 
 #result-back-title-parent {
@@ -1083,7 +1087,7 @@ tr td:first-child {
 }
 
 
-#internal-server-error-background, #cannot-recreate-record-background {
+#internal-server-error-background, #cannot-recreate-record-background, #server-refused-error-background {
   position: fixed;
   top: 0;
   left: 0;
@@ -1095,7 +1099,7 @@ tr td:first-child {
   align-items: center;
 }
 
-#internal-server-error, #cannot-recreate-record-text {
+#internal-server-error, #cannot-recreate-record, #server-refused-error {
   width: 50vw;
   max-width: 50vw;
   height: 50vh;
@@ -1106,6 +1110,7 @@ tr td:first-child {
   justify-content: center;
   align-items: center;
   flex-direction: column;
+  padding: 30px;
 }
 
 #noWorkingWindow {

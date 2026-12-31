@@ -1,4 +1,6 @@
 // Elements
+export const mainContainerEl = document.getElementById('mainContainer');
+
 export const authParentEl = document.getElementById('auth-parent')
 export const authFreeBoxEl = document.getElementById('auth-free-box')
 export const authBoxEl = document.getElementById('auth-box')
@@ -90,6 +92,7 @@ export const htpWrapperElement = document.getElementById("htpWrapper");
 export const bestScoreElement = document.getElementById("bestScore");
 export const lastScoreElement = document.getElementById("lastScore");
 export const bestChainElement = document.getElementById("bestChain");
+export const evaluateCommentContainerElement = document.getElementById("evaluateCommentContainer");
 export const evaluateElement = document.getElementById("evaluate");
 export const evaluateCommentElement = document.getElementById("evaluateComment");
 export const resultSsrbtnElement = document.getElementById("resultSsrbtn");
@@ -107,6 +110,7 @@ export const loadingBackgroundEl = document.getElementById('loading-background')
 
 export const internalServerErrorEl = document.getElementById('internal-server-error-background')
 export const internalServerErrorButtonEl = document.getElementById('internal-server-error-button')
+export const serverRefusedErrorEl = document.getElementById('server-refused-error-background')
 
 export const resultRankingTBodyEl = document.getElementById('result-ranking-tbody')
 

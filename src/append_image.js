@@ -72,14 +72,18 @@ const createSsrbtn = () => {
   }
 }
 
-createCursor()
-createExplosion()
-createSsrb0()
-createSsrb(1)
-createSsrb(2)
-createSsrb(3)
-createSsrb(4)
-createSsrb(5)
-createSsrb100()
-createSsrb101()
-createSsrbtn()
+const init = () => {
+  createCursor()
+  createExplosion()
+  createSsrb0()
+  createSsrb(1)
+  createSsrb(2)
+  createSsrb(3)
+  createSsrb(4)
+  createSsrb(5)
+  createSsrb100()
+  createSsrb101()
+  createSsrbtn()
+}
+
+init()

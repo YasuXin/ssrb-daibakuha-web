@@ -20,7 +20,7 @@
 </head>
 <body>
 
-<div id="mainContainer">
+<div id="mainContainer" class="hidden fadein">
 
   <main>
     <div id="canvas"></div>
@@ -55,7 +55,7 @@
 
         <div>総合評価 : <span id="evaluate"></span></div>
 
-        <div id="evaluateCommentContainer">
+        <div id="evaluateCommentContainer" class="hidden">
           <div id="evaluateCommentBox">
             <div id="evaluateComment"></div>
           </div>
@@ -687,7 +687,6 @@
 
 <div id="result-ranking-container" class="knewave fadein hidden">
   <div id="result-ranking-box">
-    <h1>ランキング</h1>
 
     <div id="result-post-error" class="hidden">
       <div>予期せぬエラーが発生しました</div>
@@ -717,9 +716,7 @@
 
         </tbody>
       </table>
-    </div>
 
-    <div>
       <button id="resultRankingCloseButton" class="button button_m">戻る</button>
     </div>
 
@@ -871,8 +868,17 @@
     </div>
   </div>
 </div>
+
+<div id="server-refused-error-background" class="hidden">
+  <div id="server-refused-error">
+    <h2 id="server-refused-error-text">サーバーに接続できませんでした（起動していないか、ネットワークの問題です）</h2>
+    <p>現在サーバーが停止しています。時間をおいて再度お試しください</p>
+
+  </div>
+</div>
+
 <div id="cannot-recreate-record-background" class="hidden">
-  <div id="cannot-recreate-record-parent">
+  <div id="cannot-recreate-record">
     <div id="cannot-recreate-record-text">同じレコードを二度以上送信できません</div>
   </div>
 </div>
