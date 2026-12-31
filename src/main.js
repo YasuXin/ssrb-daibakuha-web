@@ -1373,10 +1373,13 @@ let runRunner = Runner.create();
 
 // SSRBタイトル画像の初期処理
 for (let i = 1; i <= 5; i++) {
+
   let imgRand1 = Math.floor(Math.random() * 8);
 
   let imgElement = document.createElement('img');
-  imgElement.style.width = 100 / 6 + '%';
+  const width = 100 / 6
+  imageEl.style.height = width
+  imgElement.style.width = width + '%';
   if(imgRand1 === 0) {
     let imgRand2 = Math.floor(Math.random() * 2);
     if(imgRand2 === 0) {
