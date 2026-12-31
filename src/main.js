@@ -307,7 +307,7 @@ const throwConsoleError = (e) => {
   } else if (e.status === 500) {
     console.error('INTERNAL SERVER ERROR : ' + e)
     internalServerErrorEl.classList.remove('hidden')
-  }else if (e instanceof TypeError) {
+  } else if (e instanceof TypeError) {
     console.error('NETWORK ERROR : ' + e)
     serverRefusedErrorEl.classList.remove('hidden')
   } else {
@@ -660,6 +660,8 @@ const refresh_token = async () => {
 // ログアウト
 const logout = async () => {
 
+  loadingBackgroundEl.classList.remove('hidden')
+
   await refreshIfAccessCookieNotExists()
 
   const res = await postWithAuth('/auth/logout')
@@ -673,6 +675,11 @@ const logout = async () => {
 
     await setUser()
     createHistoryDom()
+
+    loadingBackgroundEl.classList.add('hidden')
+  } else {
+    internalServerErrorEl.classList.remove('hidden')
+    loadingBackgroundEl.classList.add('hidden')
   }
 }
 logoutButtonEl.addEventListener('pointerdown', logout)
