@@ -975,6 +975,9 @@ const explosionGifPath = basicImagePath + "explosion.gif"
 // Arrays
 const colors = ["gray", "white", "green", "purple", "orange"];
 
+const imageWidth = 100 / 6
+imageEl.style.height = width + '%'
+
 //変数
 let width = window.innerWidth / 1960 * 1200;
 let height = window.innerWidth / 2 - 120;
@@ -1377,9 +1380,8 @@ for (let i = 1; i <= 5; i++) {
   let imgRand1 = Math.floor(Math.random() * 8);
 
   let imgElement = document.createElement('img');
-  const width = 100 / 6
-  imageEl.style.height = width + '%'
-  imgElement.style.width = width + '%';
+
+  imgElement.style.width = imageWidth + '%';
   if(imgRand1 === 0) {
     let imgRand2 = Math.floor(Math.random() * 2);
     if(imgRand2 === 0) {
