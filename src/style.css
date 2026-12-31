@@ -96,9 +96,6 @@ input::placeholder {
   100% {opacity: 1;}
 }
 
-#images > img {
-  animation: fadein 0.5s ease-in-out forwards;
-}
 #mainContainer {
   position: relative;
   height: var(--main-container-height);
