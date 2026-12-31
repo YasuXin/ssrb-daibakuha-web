@@ -1378,7 +1378,7 @@ for (let i = 1; i <= 5; i++) {
 
   let imgElement = document.createElement('img');
   const width = 100 / 6
-  imageEl.style.height = width
+  imageEl.style.height = width + '%'
   imgElement.style.width = width + '%';
   if(imgRand1 === 0) {
     let imgRand2 = Math.floor(Math.random() * 2);
