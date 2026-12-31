@@ -31,7 +31,7 @@ import {
   loginNameInputEl,
   loginPasswordInputEl,
   loginSubmitButtonEl,
-  loginSubmitFormEl, logoutButtonEl, mainContainerEl,
+  loginSubmitFormEl, logoutButtonEl,
   plusScoreElement, registerRankingButtonEl, registerRankingNotAuthEl,
   reloadButtonElement,
   reloadGameButtonEl, resultAuthEl,
@@ -50,7 +50,7 @@ import {
   switchOffMusicEl,
   switchOnMusicEl,
   timerElement,
-  titleContainerElement,
+  titleContainerElement, titleTextEl,
   updateName400ErrorEl,
   updateName409ErrorEl, updateNameButtonEl, updateNameCloseButtonEl,
   updateNameContainerEl,
@@ -975,9 +975,6 @@ const explosionGifPath = basicImagePath + "explosion.gif"
 // Arrays
 const colors = ["gray", "white", "green", "purple", "orange"];
 
-const imageWidth = 100 / 6
-imageEl.style.height = width + '%'
-
 //変数
 let width = window.innerWidth / 1960 * 1200;
 let height = window.innerWidth / 2 - 120;
@@ -1381,7 +1378,8 @@ for (let i = 1; i <= 5; i++) {
 
   let imgElement = document.createElement('img');
 
-  imgElement.style.width = imageWidth + '%';
+  imgElement.style.width = 100 / 6 + '%';
+
   if(imgRand1 === 0) {
     let imgRand2 = Math.floor(Math.random() * 2);
     if(imgRand2 === 0) {
@@ -1407,6 +1405,7 @@ for (let i = 1; i <= 5; i++) {
   }
 
   imageEl.appendChild(imgElement);
+  titleTextEl.classList.remove('hidden');
 }
 
 /*

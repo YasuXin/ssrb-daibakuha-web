@@ -131,6 +131,7 @@ main {
   height: calc(var(--canvas-height) - 10px);
   background-image: radial-gradient(circle, rgba(0,50,25, 0.9), rgba(0, 0, 0, 0.9));
   border: 5px double rgb(60,60,0);
+  animation: fadein 0.5s ease-in-out forwards;
 }
 
 #titleSSRB {

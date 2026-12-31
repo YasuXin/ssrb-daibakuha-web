@@ -1,5 +1,5 @@
 // Elements
-export const mainContainerEl = document.getElementById('mainContainer');
+export const titleTextEl = document.getElementById('titleText');
 
 export const authParentEl = document.getElementById('auth-parent')
 export const authFreeBoxEl = document.getElementById('auth-free-box')
