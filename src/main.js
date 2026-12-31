@@ -1404,7 +1404,6 @@ for (let i = 1; i <= 5; i++) {
   imageEl.appendChild(imgElement);
 
   mainContainerEl.classList.remove('hidden')
-  loadingBackgroundEl.classList.add('hidden')
 }
 
 /*
