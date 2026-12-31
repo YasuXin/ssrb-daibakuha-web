@@ -733,6 +733,8 @@ const createRecordMyRankingAndTop10 = async () => {
     return
   }
 
+  loadingBackgroundEl.classList.remove('hidden')
+
   await refreshIfAccessCookieNotExists()
 
   if (myAccount.get('token') && myAccount.get('user')) {
@@ -752,15 +754,18 @@ const createRecordMyRankingAndTop10 = async () => {
       registerRankingButtonEl.classList.add('hidden')
       checkRankingButtonEl.classList.remove('hidden')
       afterCreateRecordMyRankingAndTop10 = true
+      loadingBackgroundEl.classList.add('hidden')
     } else {
       resultAuthEl.classList.add('hidden')
       resultPostErrorEl.classList.remove('hidden')
       resultRankingContainerEl.classList.remove('hidden')
+      loadingBackgroundEl.classList.add('hidden')
     }
   } else {
     resultAuthEl.classList.add('hidden')
     resultPostErrorEl.classList.add('hidden')
     resultRankingContainerEl.classList.add('hidden')
+    loadingBackgroundEl.classList.add('hidden')
   }
 }
 
